@@ -56,8 +56,8 @@ ALL_DIRECTIONS = (UP, DOWN, LEFT, RIGHT)
 # speed = frames per second (higher = faster snake).
 # From the second level on (index 1) an enemy snake appears.
 LEVELS = [
-    {"speed": 8,  "walls": []},
-    {"speed": 9,  "walls": [(8, 5, 14, 1), (8, 14, 14, 1)]},
+    {"speed": 7,  "walls": []},
+    {"speed": 8,  "walls": [(8, 5, 14, 1), (8, 14, 14, 1)]},
     {"speed": 10, "walls": [(10, 2, 1, 7), (10, 12, 1, 6),
                             (20, 2, 1, 6), (20, 11, 1, 7)]},
     {"speed": 11, "walls": [(3, 3, 1, 4), (3, 3, 5, 1),
